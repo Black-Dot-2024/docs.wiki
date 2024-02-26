@@ -5,23 +5,20 @@ v 0.0.0 / áreas del CMMI
 Esta sección debe describir el objetivo principal de la política. Debe explicar qué se busca lograr con la implementación de ésta en términos de mejora de procesos, eficiencia, calidad, etc.
 
 ## Notas introductorias
-Proporciona un resumen o contexto general de la política. Esto puede incluir su importancia, cómo se relaciona con otros procesos, y cualquier supuesto o principio fundamental que subyace a este proceso.
+Proporciona un resumen o contexto general de la política. Esto puede incluir su importancia, cómo se relaciona con otros procesos, y cualquier supuesto o principio fundamental que subyace a esta política.
 
 ## Involucrados
-Los involucrados en el proceso
+Los involucrados en la política
 
 ## Entradas
-En qué situaciones puede ejecutarse el proceso
+En qué situaciones puede ejecutarse la política
 
 ## Salidas
-Lo que resulta del proceso
-
-## Diagrama
-El diagrama del proceso es opcional
+Lo que resulta de la política
 
 ## Descripción
 1. Primer punto de la política 
-    - 1.1 Primer inciso del primer punto de la política.
+    - 1.1 Primer inciso del primer punto de la política
 2. Segundo punto de la política
 3. Tercer punto de la política
 
