@@ -31,7 +31,7 @@
 |Daniel Hurtado| | Team member| | |
 |Diego Perdomo| | Team member| | |
 |Diego Vega| | Team member| | |
-|Frida Bailleres| | Team member| | |
+|Frida Bailleres| @FridaBG| Team member| | |
 |Ian PC| | Team member| | |
 |Juan Pablo Cabrera| | Team member| | |
 |Mafer Moreno| | Team member| | ||
