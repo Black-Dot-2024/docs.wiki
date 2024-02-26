@@ -1,4 +1,5 @@
-# Home
+# Wiki
+[Home](https://github.com/Black-Dot-2024/docs/wiki)
 
 # Ética
 
