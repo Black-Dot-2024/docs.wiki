@@ -1,5 +1,7 @@
 # Wiki
 * [Home](https://github.com/Black-Dot-2024/docs/wiki)
+* [Equipo](https://github.com/Black-Dot-2024/docs/wiki/Equipo:)
+* [Misión, Visión, Valores y Objetivos](https://github.com/Black-Dot-2024/docs/wiki/Misi%C3%B3n,-Visi%C3%B3n,-Valores-y-Objetivos:)
 
 # Ética
 
