@@ -50,7 +50,7 @@ El diagrama del proceso es opcional
             <td rowspan=4>Nombre fase</td>
             <td>Act 1</td>
             <td rowspan=2>Responsable 1</td>
-            <td rowspan=2>SP</td>
+            <td rowspan=4>SP</td>
         </tr>
         <tr>
             <td>Act 2</td>
