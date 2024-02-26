@@ -46,13 +46,15 @@
 * Cada rol se somete a decisión al inicio de cada parcial
 * Se designó que cada proyecto tenga un Rol de liderazgo, por lo que no prodrá haber más de dos personas asignadas 
 ##Comunicación:
-Los canales de comunicacion oficiales son:
+###Los canales de comunicacion oficiales son:
 * [Discord del departamento](https://discord.com/channels/1206741615180517406/1206741616027639883)
 * [Discord de los profesores](https://discord.com/channels/1204425548840050748/1204425549297090561)
-Herramientas de gestión de actvidades
+
+###Herramientas de gestión de actvidades
 * [Calendario del grupo](https://calendar.google.com/calendar/u/0?cid=YTAxYWYwZDE0MjNjZWE5OWM1MjgwZjEyMmVmNDJiNjIxMTMxMTllMWQ2ZTljODgzODFhOGFhYTVhNTE2ZGE5N0Bncm91cC5jYWxlbmRhci5nb29nbGUuY29t)
 * Github
-Horario de comunicación:
+
+###Horario de comunicación:
 * 9:00 - 20:00 L-V
 * S-D Bajo demanda
 
