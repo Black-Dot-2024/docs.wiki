@@ -12,4 +12,4 @@
 # Manuales
 
 # Plantillas
-[PL‐BDT‐001 Plantilla de Procesos](https://github.com/Solify-IT/docs/wiki/PL0---Plantilla-para-procesos)
+[PL‐BDT‐001 Plantilla de Procesos](https://github.com/Black-Dot-2024/docs/wiki/PL%E2%80%90BDT%E2%80%90001-Plantilla-de-Procesos)
