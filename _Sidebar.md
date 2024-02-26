@@ -18,3 +18,4 @@
 * [PL‐BDT‐001 Plantilla de Procesos](https://github.com/Black-Dot-2024/docs/wiki/PL%E2%80%90BDT%E2%80%90001-Plantilla-de-Procesos)
 * [PL-BDT-002 Plantilla de Políticas](https://github.com/Black-Dot-2024/docs/wiki/PL%E2%80%90BDT%E2%80%90002-Plantilla-de-Pol%C3%ADticas)
 * [PL-BDT-003 Plantilla de Estándares](https://github.com/Black-Dot-2024/docs/wiki/PL%E2%80%90BDT%E2%80%90003-Plantilla-de-Est%C3%A1ndares)
+* [PL-BDT-004 Plantilla de Manuales](https://github.com/Black-Dot-2024/docs/wiki/PL%E2%80%90BDT%E2%80%90004-Plantilla-de-Manuales)
