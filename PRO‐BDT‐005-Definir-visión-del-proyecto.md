@@ -36,6 +36,7 @@ El diagrama del proceso es opcional
 | Definición | Definir un método de estimación de las tareas del proyecto | Equipo de trabajo | PP SP 1.2 |
 | Validación | Act 2 | Responsable 1 | SP |
 | Validación | Act 2 | Responsable 1 | SP |
+| Validación | Act 2 | Responsable 1 | SP |
 
 ## Control de cambios
 | Versión | Cambio | Autor del cambio | Aprobado por | Fecha de cambio |
