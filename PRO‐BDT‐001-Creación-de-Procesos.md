@@ -26,7 +26,7 @@ Nuevo proceso ya documentado.
 | Definición | Identificar y definir las salidas del proceso | Autor del proceso | OPF SP1.1 <br> OPD SP1.1 |
 | Definición | Identificar y definir las fases del proceso y sus actividades correspondientes. Comprobar qué Specific Practices de las distintas áreas del CMMI cumple cada fase.| Autor del proceso | OPF SP1.1 <br> OPD SP1.1 |
 | Definición | **POR REVISAR:** Establecer métricas para medir la calidad en la salida de los procesos | Autor del proceso | OPF SP1.1 <br> OPD SP1.1 |
-| Definición | Validar que la redacción del proceso se alinee al [estándar de redacción](https://docs.google.com/document/d/1uFzYZJNdySSsgVq3UYTH9vkBogamNARxm9Gb-ceqhT0/edit?usp=sharing) del departamento | Autor del proceso | OPF SP1.1 <br> OPD SP1.1 |
+| Definición | Validar que la redacción del proceso se alinee al [estándar de redacción](https://github.com/Black-Dot-2024/docs/wiki/EST%E2%80%90BDT%E2%80%90001-Redacci%C3%B3n-para-Documentos) del departamento | Autor del proceso | OPF SP1.1 <br> OPD SP1.1 |
 | Implementación | Proponer al equipo el uso del proceso creado. Si hay retroalimentación, se regresa a la fase de definición | Autor del proceso | OPD SP1.1 |
 | Seguimiento | Dar seguimiento a la correcta implementación del proceso por parte del departamento | SEPG | OPD SP1.1 |
 
