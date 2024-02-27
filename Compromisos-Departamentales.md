@@ -53,7 +53,7 @@ Mantener una comunicación activa dentro del departamento en horario laboral: 9:
 
 ### Compromiso 04: Juntas del Departamento
 
-***NOTA. Revisar**  
+***NOTA.** Revisar
 
 #### Descripción
 
