@@ -30,7 +30,7 @@
 |Denisse Dominguez| | Team member| | |
 |Daniel Hurtado| | Team member| | |
 |Diego Perdomo| | Team member| | |
-|Diego Vega| | Team member| | |
+|Diego Vega| @dvegaa20 | Team member| | |
 |Frida Bailleres| @FridaBG| Team member| | |
 |Ian PC| | Team member| | |
 |Juan Pablo Cabrera| | Team member| | |
