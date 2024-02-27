@@ -26,24 +26,7 @@ El diagrama del proceso es opcional
 
 
 ## Control de cambios
-<table>
-    <thead>
-        <tr>
-            <th>Versión</th>
-            <th>Cambio</th>
-            <th>Autor del cambio</th>
-            <th>Aprobado por</th>
-            <th>Fecha de cambio</th>
-        </tr>
-    </thead>
-    <tbody align="center">
-        <tr>
-            <td>v 0.0.0</td>
-            <td>Descripción del cambio</td>
-            <td>Nombre</td>
-            <td>Nombre</td>
-            <td>dd/mm/aaaa</td>
-        </tr>
-    </tbody>
-</table>
+| Versión | Cambio                 | Autor del cambio | Aprobado por | Fecha de cambio |
+|---------|------------------------|------------------|--------------|-----------------|
+| v 0.0.0 | Descripción del cambio | Nombre           | Nombre       | dd/mm/aaaa      |
 
