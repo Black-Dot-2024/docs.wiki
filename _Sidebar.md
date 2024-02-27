@@ -10,6 +10,7 @@
 
 # Procesos
 * [PRO-BDT-001 Creación de Procesos](https://github.com/Black-Dot-2024/docs/wiki/PRO%E2%80%90BDT%E2%80%90001-Creaci%C3%B3n-de-Procesos)
+* [PRO-BDT-002 Forma de Trabajo](https://github.com/Black-Dot-2024/docs/wiki/PRO%E2%80%90BDT%E2%80%90002-Forma-de-Trabajo)
 * [PRO-BDT-003 Identificación de la Necesidad del Cliente](https://github.com/Black-Dot-2024/docs/wiki/PRO%E2%80%90BDT%E2%80%90003-Identificaci%C3%B3n-de-la-necesidad-del-cliente)
 * [PRO‐BDT‐004 Recolección y Entendimiento de requerimientos](https://github.com/Black-Dot-2024/docs/wiki/PRO%E2%80%90BDT%E2%80%90004-Recolecci%C3%B3n-y-Entendimiento-de-requerimientos)
 
