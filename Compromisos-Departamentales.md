@@ -1,3 +1,7 @@
+Cada miembro del departamento BlackDot se compromete a cumplir con los siguientes compromisos.
+
+
+En caso de incumplimiento, se aplicarán las consecuencias correspondientes.
 
 ## Índice
 
@@ -9,9 +13,6 @@
 - [Compromiso 06: Respeto en la comunicación](#compromiso-06-respeto-en-la-comunicación)
 - [Compromiso 07: Asistencia interpersonal](#compromiso-07-asistencia-interpersonal)
 
-## Compromisos
-
-Cada miembro del departamento se compromete a cumplir con los siguientes compromisos. En caso de incumplimiento, se aplicarán las consecuencias correspondientes.
 
 ### Compromiso 01: Ejecución de horas
 
