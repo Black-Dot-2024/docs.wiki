@@ -10,6 +10,7 @@
 
 # Procesos
 * [PRO-BDT-001 Creación de Procesos](https://github.com/Black-Dot-2024/docs/wiki/PRO%E2%80%90BDT%E2%80%90001-Creaci%C3%B3n-de-Procesos)
+* [PRO-BDT-003 Identificación de la Necesidad del Cliente](https://github.com/Black-Dot-2024/docs/wiki/PRO%E2%80%90BDT%E2%80%90003-Identificaci%C3%B3n-de-la-necesidad-del-cliente)
 
 # Estándares
 
