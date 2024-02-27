@@ -23,13 +23,10 @@ El diagrama del proceso es opcional
 | Fase | Actividades | Responsables | Prácticas Asociadas al CMMI |
 |------|-------------|--------------|-----------------------------|
 | Nombre fase | Act 1 | Responsable 1 | SP |
-| Act 2       | | | |
-| Act 3       | SP | | |
-| Act 4       | | | |
-| Nombre fase | Act 1 | Responsable 1 | SP |
-| Act 2       | | | |
-| Act 3       | Responsable 2 | | |
-| Act 4       | | | |
+| Nombre fase | Act 2 | Responsable 1 | SP |
+| Nombre fase | Act 3 | Responsable 2 | SP |
+| Nombre fase | Act 4 | Responsable 2 | SP |
+| Nombre fase | Act 5 | Responsable 3 | SP |
 
 ## Control de cambios
 | Versión | Cambio | Autor del cambio | Aprobado por | Fecha de cambio |
