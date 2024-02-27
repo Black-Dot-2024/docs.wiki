@@ -11,7 +11,7 @@ No hay notas introductorias.
 Team Members, Architecture Owner y Product Owner.
 
 ## Entradas
-Haber completado el proceso [PRO-BDT-005 Definir visión del proyecto](https://docs.google.com/document/d/1JwK3uwFWeUqF6eAcztgV4CS9QAuln6GeqoJkNNziHCc/edit).
+Haber completado el proceso [PRO-BDT-005 Definir visión del proyecto](https://github.com/Black-Dot-2024/docs/wiki/PRO%E2%80%90BDT%E2%80%90005-Definir-visi%C3%B3n-del-proyecto).
 
 ## Salidas
 Impact mapping. Definición de requisitos funcionales, no funcionales, de información y de negocio validados con el cliente, priorizados por el PO y validados por el equipo. 
@@ -37,6 +37,6 @@ El diagrama del proceso es opcional
 | Versión | Cambio | Autor del cambio | Aprobado por | Fecha de cambio |
 |---------|--------|------------------|--------------|-----------------|
 | v 1.0.0 | Realización del proceso | Damariz Licea <br> Alejandra Cabrera <br> Uri Gopar <br> Ramona Nájera | | 24/02/2024 |
-| v 1.0.1 | Se quitaron las fases de análisis de necesidad y definición de visión para llevarlas a cabo en el proceso [PRO-BDT-005 Definir visión del proyecto](https://github.com/Black-Dot-2024/docs/wiki/PRO%E2%80%90BDT%E2%80%90005-Definir-visi%C3%B3n-del-proyecto) y [PRO-BDT-003 Identificación de la necesidad del cliente](https://docs.google.com/document/d/1kCi6UcoH_Ld8t1XU23ZCm3bFzNL5cXA_Xh6ZcrY3MhM/edit) | Carlos Velasco | Alejandra Cabrera | 25/02/2024 |
+| v 1.0.1 | Se quitaron las fases de análisis de necesidad y definición de visión para llevarlas a cabo en el proceso [PRO-BDT-005 Definir visión del proyecto](https://github.com/Black-Dot-2024/docs/wiki/PRO%E2%80%90BDT%E2%80%90005-Definir-visi%C3%B3n-del-proyecto) y [PRO-BDT-003 Identificación de la necesidad del cliente](https://github.com/Black-Dot-2024/docs/wiki/PRO%E2%80%90BDT%E2%80%90003-Identificaci%C3%B3n-de-la-necesidad-del-cliente) | Carlos Velasco | Alejandra Cabrera | 25/02/2024 |
 | v 1.0.2 | Se usa la denominación del autor Ian Sommerville, “requerimientos de usuario” y “requerimientos de sistema” | Ricardo Fernández | Aprobado en Junta Departamental | 26/02/2024 |
 | v 1.0.3 | Intercambio en la secuencia de fases: primero se validan los requerimientos con el cliente y después se priorizan por el PO | Ricardo Fernández | Ramona Nájera <br> Armando Rosas | 26/02/2024 |
