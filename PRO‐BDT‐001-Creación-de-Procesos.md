@@ -4,9 +4,6 @@ v 1.0.1  / OPD, OPF
 ## Propósito
 Facilitar a los miembros del departamento una metodología clara y concisa para tener  una buena base para definir nuevos procesos y así eficientar las formas de trabajo del departamento.
 
-## Notas introductorias
-No hay notas introductorias.
-
 ## Involucrados
 Todos los interesados en definir nuevos procesos.
 
@@ -15,9 +12,6 @@ Se identifica una nueva necesidad, resultado de inconsistencias en las práctica
 
 ## Salidas
 Nuevo proceso ya documentado.
-
-## Diagrama
-El diagrama del proceso es opcional
 
 ## Descripción
 | Fase | Actividades | Responsables | Prácticas Asociadas al CMMI |
