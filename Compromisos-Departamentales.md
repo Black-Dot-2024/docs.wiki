@@ -53,6 +53,8 @@ Mantener una comunicación activa dentro del departamento en horario laboral: 9:
 
 ### Compromiso 04: Juntas del Departamento
 
+***NOTA. Revisar**  
+
 #### Descripción
 
 Asistir a las juntas semanales del departamento:
@@ -64,20 +66,6 @@ Asistir a las juntas semanales del departamento:
 
 1. Leer la minuta de la junta.
 2. Sin derecho a réplica sobre los temas y decisiones tomadas durante la junta.
-
----
-
-### Compromiso 05: Minutas sobre juntas
-
-**Nota: Este compromiso se va a convertir en un proceso**
-
-#### Descripción
-
-Como departamento, nos comprometemos a redactar minutas por cada junta. Dependiendo el tipo de junta, cambiará el número de personas realizando minutas.
-
-#### **Consecuencias de incumplimiento**
-
-1. No existirán registros de lo hablado en la junta.
 
 ---
 
