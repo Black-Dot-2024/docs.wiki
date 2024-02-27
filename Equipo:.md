@@ -1,11 +1,11 @@
 # Roles del equipo:
 | Rol| Descripción|Responsabilidades|
 | ----------- | ----------- |----------- |
-| Team Lead | Se encarga de que el producto salga lo más pronto posible  | * Experto en el proceso * Mantiene al equipo enfocado en lograr los objetivos *Remueve impedimientos |
-| Product Owner | Responable de que se haga el producto adecuado  | *Dueño de la visión del producto, alcance y prioridades de la solución |
-| Architecture Owner | Responsable de que el producto sea el correcto | *Dueño de las decisiones de arquitectura y prioridades técnicas * Mitiga los riesgos técnicos prncipales |
-| Program Manager | Es la persona que verica que se cumplan los acuerdos del departamento y que los proyectos funcionen, utilizando el talento y las habilidades de los miembros del equipo | *Asegurarse que el proyecto sea exitoso  |
-| Team Member | Miembro funcional del equipo que etrega la solución | *Encargado de seleccionar sus tareas *Encargado de estimar sus storypoints  |
+| Team Lead | Responsable de la efectividad y mejora continua de los procesos que sigue el equipo  | * Facilita la cooperación entre todos los roles y funciones * Se asegura que el equipo está operando de forma correcta y productiva * Mantiene al equipo enfocado dentro del contexto de la visión y metas del proyecto * Es responsable de remover cualquier impedimento para el equipo * Mantiene una comunicación abierta y honesta con todos los involucrados en el proyecto * Mentorea a otros en el uso y aplicación de prácticas ágiles * Facilita la toma de decisiones |
+| Product Owner | Representa las necesidades del cliente a su equipo de trabajo | * Provee información sobre la organización del cliente * Prioriza todo el trabajo del equipo tomando en consideración las necesidades del cliente y del equipo * Continuamente re prioriza  y ajusta el alcance basado en las necesidades cambiantes del cliente * Es un participante activo en modelado y en pruebas de aceptación * Facilita las sesiones de modelado y definición de requisitos * Es la figura pública del equipo con el cliente |
+| Architecture Owner | Responsable de las decisiones de la arquitectura y facilita la creación y evolución del diseño de la solución | * Guiar la creación y evolución de la arquitectura de la solución * Enseñar a otros de las prácticas de la arquitectura * Asegurarse que el equipo use la arquitectura correctamente * Promover un buen diseño y refactorizar para minimizar la deuda técnica * Asegurarse que la solución se integre y se pruebe regularmente |
+| Program Manager | Es la persona que verifica que se cumplan los acuerdos del departamento y que los proyectos funcionen, utilizando el talento y las habilidades de los miembros del equipo | *Asegurarse que el proyecto sea exitoso  |
+| Team Member | Se enfoca en producir la solución para el cliente | * Ir con el Product Owner por información de la organización del cliente y tomar decisiones * Trabajar con el Architecture Owner para mejorar la arquitectura * Asignarse su propio trabajo * Seguir convenciones del departamento y mejorar la infraestructura actual * Liderar juntas |
 
 # Equipo
 | Nombre| Usuario |Rol Primer Periodo| Rol Segundo Periodo| Rol Tercer Periodo|
