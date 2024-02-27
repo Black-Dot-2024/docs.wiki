@@ -1,4 +1,4 @@
-# PRO-BDT-003 Identificación de la necesidad del cliente
+# PRO-BDT-003 Identificación de la Necesidad del Cliente
 v 1.0.0 / PP, PMC, RD, CM, VAL
 
 ## Propósito
