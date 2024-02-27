@@ -20,19 +20,19 @@ Lo que resulta del proceso
 El diagrama del proceso es opcional
 
 ## Descripción
-| Fase        | Actividades   | Responsables  | Prácticas Asociadas al CMMI |
-|-------------|---------------|---------------|-----------------------------|
-| Nombre fase | Act 1         | Responsable 1 | SP                          |
-| Act 2       |               |               |                             |
-| Act 3       | SP            |               |                             |
-| Act 4       |               |               |                             |
-| Nombre fase | Act 1         | Responsable 1 | SP                          |
-| Act 2       |               |               |                             |
-| Act 3       | Responsable 2 |               |                             |
-| Act 4       |               |               |                             |
+| Fase | Actividades | Responsables | Prácticas Asociadas al CMMI |
+|------|-------------|--------------|-----------------------------|
+| Nombre fase | Act 1 | Responsable 1 | SP |
+| Act 2       | | | |
+| Act 3       | SP | | |
+| Act 4       | | | |
+| Nombre fase | Act 1 | Responsable 1 | SP |
+| Act 2       | | | |
+| Act 3       | Responsable 2 | | |
+| Act 4       | | | |
 
 ## Control de cambios
-| Versión | Cambio                 | Autor del cambio | Aprobado por | Fecha de cambio |
-|---------|------------------------|------------------|--------------|-----------------|
-| v 0.0.0 | Descripción del cambio | Nombre           | Nombre       | dd/mm/aaaa      |
+| Versión | Cambio | Autor del cambio | Aprobado por | Fecha de cambio |
+|---------|--------|------------------|--------------|-----------------|
+| v 0.0.0 | Descripción del cambio | Nombre | Nombre | dd/mm/aaaa |
 
