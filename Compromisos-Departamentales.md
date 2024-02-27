@@ -1,4 +1,3 @@
-# Compromisos Departamentales
 
 ## Índice
 
