@@ -16,6 +16,7 @@
 * [PRO‐BDT‐005 Definir visión del proyecto](https://github.com/Black-Dot-2024/docs/wiki/PRO%E2%80%90BDT%E2%80%90005-Definir-visi%C3%B3n-del-proyecto)
 
 # Estándares
+* [EST-BDT-001 Redacción para Documentos](https://github.com/Black-Dot-2024/docs/wiki/EST%E2%80%90BDT%E2%80%90001-Redacci%C3%B3n-para-Documentos)
 
 # Manuales
 
