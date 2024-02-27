@@ -17,7 +17,7 @@
 |Carlos Salguero| @salgue441| Arquitecture Owner| | |
 |Cajas | @cajas| Arquitecture Owner| | |
 |Rodrigo Terán| @Terán| Team Leader| | |
-|Charlie Velasco| @Charlie| Team Leader| | |
+|Charlie Velasco| @charlesvela66| Team Leader| | |
 |Ricardo Rosales | | Team member| | |
 |Diego Sandoval| | Team member| | |
 |Diego Llaca | | Team member| | |
