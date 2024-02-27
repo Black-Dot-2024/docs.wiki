@@ -20,50 +20,16 @@ Lo que resulta del proceso
 El diagrama del proceso es opcional
 
 ## Descripción
-<table>
-    <thead>
-        <tr>
-            <th>Fase</th>
-            <th>Actividades</th>
-            <th>Responsables</th>
-            <th>Prácticas Asociadas al CMMI</th>
-        </tr>
-    </thead>
-    <tbody align="center">
-        <tr>
-            <td rowspan=4>Nombre fase</td>
-            <td>Act 1</td>
-            <td rowspan=4>Responsable 1</td>
-            <td rowspan=2>SP</td>
-        </tr>
-        <tr>
-            <td>Act 2</td>
-        </tr>
-        <tr>
-            <td>Act 3</td>
-            <td rowspan=2>SP</td>
-        </tr>
-        <tr>
-            <td>Act 4</td>
-        </tr>
-        <tr>
-            <td rowspan=4>Nombre fase</td>
-            <td>Act 1</td>
-            <td rowspan=2>Responsable 1</td>
-            <td rowspan=4>SP</td>
-        </tr>
-        <tr>
-            <td>Act 2</td>
-        </tr>
-        <tr>
-            <td>Act 3</td>
-            <td rowspan=2>Responsable 2</td>
-        </tr>
-        <tr>
-            <td>Act 4</td>
-        </tr>
-    </tbody>
-</table>
+| Fase        | Actividades   | Responsables  | Prácticas Asociadas al CMMI |
+|-------------|---------------|---------------|-----------------------------|
+| Nombre fase | Act 1         | Responsable 1 | SP                          |
+| Act 2       |               |               |                             |
+| Act 3       | SP            |               |                             |
+| Act 4       |               |               |                             |
+| Nombre fase | Act 1         | Responsable 1 | SP                          |
+| Act 2       |               |               |                             |
+| Act 3       | Responsable 2 |               |                             |
+| Act 4       |               |               |                             |
 
 ## Control de cambios
 <table>
