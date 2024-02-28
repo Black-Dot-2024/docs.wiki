@@ -4,6 +4,9 @@ Atender la ineficiencia en el proceso de diagnóstico de los colaboradores, junt
 
 # Visión
 
+```
+Falta por agregar 
+```
 
 # Objetivos
 
@@ -11,7 +14,9 @@ Atender la ineficiencia en el proceso de diagnóstico de los colaboradores, junt
 
 # Alcance y restricciones 
 
-
+```
+Falta por agregar 
+```
 
 # Entregables
 
