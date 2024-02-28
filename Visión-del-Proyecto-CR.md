@@ -75,16 +75,14 @@ Los objetivos de la fase de construcción son:
 
 # Project Milestones
 
-| | Descripción | Fecha |
-|-|-------------|-------|
-| Inicio del proyecto | Primer día del proyecto | 13/02/2024 |
-| Validación de visión con el cliente | Validación de este documento | 01/03/2024 |
-| Prueba de la arquitectura | | | 
-| Validación del proyecto | | |
-| MVP | Primera entrega del proyecto | 10/05/2024 |
-| MBI 1.0 | | 24/05/2024 |
-| MBI 2.0 | | 07/06/2024 |
-| Fin del proyecto | Último día del proyecto | 14/06/2024 | 
+| | Fecha Esperada |
+|-|----------------|
+| ¿El stakeholder está de acuerdo con tu estrategia? | |
+| ¿Realmente puedes construir la solución propuesta? | |
+| ¿El proyecto sigue teniendo sentido? | |
+| ¿Tiene sentido liberar la solución actual? | |
+| ¿La solución va a funcionar en producción? | |
+| ¿Están contentos los stakeholders con la solución desplegada? |  |
 
 # Iteraciones del proyecto 
 
