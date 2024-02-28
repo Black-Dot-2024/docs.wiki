@@ -2,7 +2,7 @@
 
 Atender la ineficiencia en el proceso de diagnóstico de los colaboradores, junto con la falta de personalización en los formularios de captura de datos y en los planes de desarrollo.
 
-# Necesidad
+# Visión
 
 
 # Objetivos
