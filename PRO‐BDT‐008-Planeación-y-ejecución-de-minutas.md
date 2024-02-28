@@ -1,4 +1,4 @@
-# PRO-BDT-008 Planeación y ejecución juntas departamentales
+# PRO-BDT-008 Planeación y ejecución de minutas
 
 v 1.0.0 / OT
 
