@@ -9,9 +9,8 @@ En caso de incumplimiento, se aplicarán las consecuencias correspondientes.
 - [Compromiso 02: Compromiso de horas](#compromiso-02-compromiso-de-horas)
 - [Compromiso 03: Comunicación en el Departamento](#compromiso-03-comunicación-en-el-departamento)
 - [Compromiso 04: Juntas del Departamento](#compromiso-04-juntas-del-departamento)
-- [Compromiso 05: Minutas sobre juntas](#compromiso-05-minutas-sobre-juntas)
-- [Compromiso 06: Respeto en la comunicación](#compromiso-06-respeto-en-la-comunicación)
-- [Compromiso 07: Asistencia interpersonal](#compromiso-07-asistencia-interpersonal)
+- [Compromiso 05: Respeto en la comunicación](#compromiso-05-respeto-en-la-comunicación)
+- [Compromiso 06: Asistencia interpersonal](#compromiso-06-asistencia-interpersonal)
 
 
 ### Compromiso 01: Ejecución de horas
@@ -69,7 +68,7 @@ Asistir a las juntas semanales del departamento:
 
 ---
 
-### Compromiso 06: Respeto en la comunicación
+### Compromiso 05: Respeto en la comunicación
 
 #### Descripción
 
@@ -83,7 +82,7 @@ Mantener un lenguaje respetuoso y profesional en la comunicación con los demás
 
 ---
 
-### Compromiso 07: Asistencia interpersonal
+### Compromiso 06: Asistencia interpersonal
 
 #### Descripción
 
