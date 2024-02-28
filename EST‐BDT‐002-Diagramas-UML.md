@@ -19,7 +19,7 @@ La importancia de este documento es mantener un estándar e identidad para todos
 1. Las herramienta a utilizar para diseñar los diagramas será [draw.io](https://app.diagrams.net/).
 
 ### Figuras
-1. Pendiente.
+1. Usar las figuras presentadas en [este diagrama](https://lucid.app/lucidchart/661beab2-311a-4255-b153-dd8a5799374b/edit?invitationId=inv_4e4282af-3e5d-49a2-9e7a-bc3ded660366&page=wBzdocGomGPM#).
 
 ## Control de cambios
 | Versión | Cambio                 | Autor del cambio | Aprobado por | Fecha de cambio |
