@@ -1,4 +1,4 @@
-# Need
+# Necesidad
 
 Mejorar la trazabilidad y continuidad de las actividades de los proyectos de la empresa y facilitar la comunicación de éstos entre los departamentos legal y contable.
 
