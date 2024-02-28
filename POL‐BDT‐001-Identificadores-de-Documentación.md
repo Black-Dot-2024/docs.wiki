@@ -38,9 +38,15 @@ Asignación correcta de identificador de un manual, política o proceso.
     - BDT: Referencia a los autores del manual, Black Dot
     - 00X: Asigna un número de proceso único, aumentando en una unidad por cada nuevo documento creado de este tipo.
 
+6. Aquellos documentos que se hayan identificado como **GUÍAS**, serán nombrados utilizando el siguiente estándar **GUI-BDT-00X Nombre de la Guía**
+    - GUI: Hace referencia a que es un documento departamental de tipo Guía
+    - BDT: Referencia a los autores del manual, Black Dot
+    - 00X: Asigna un número de proceso único, aumentando en una unidad por cada nuevo documento creado de este tipo.
+
 ## Control de cambios
 | Versión | Cambio                 | Autor del cambio | Aprobado por | Fecha de cambio |
 |---------|------------------------|------------------|--------------|-----------------|
 | v 1.0.0 | Creación de la política | Arturo Díaz, <br> Ian Joab Padrón           |        | 26/02/2024      |
 | v 1.0.1 | Agregar nomenclatura para Estándares y Plantillas | Sergio Garnica González           |        | 26/02/2024      |
+| v 1.0.2 | Agregar nomenclatura para Guías| Diego Sandoval           |   Daniel Cajas     | 28/02/2024      |
 
