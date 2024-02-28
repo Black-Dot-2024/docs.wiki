@@ -1,5 +1,5 @@
 # PRO-BDT-001 Creación de Procesos
-v 1.0.1  / OPD, OPF
+v 1.0.2 / OPD, OPF
 
 ## Propósito
 Facilitar a los miembros del departamento una metodología clara y concisa para tener  una buena base para definir nuevos procesos y así eficientar las formas de trabajo del departamento.
