@@ -17,7 +17,7 @@ Nuevo proceso ya documentado.
 | Fase | Actividades | Responsables | Prácticas Asociadas al CMMI |
 |------|-------------|--------------|-----------------------------|
 | Identificación | Verificar si ya existe un proceso que cumpla con los  propósitos del proceso a definir | Autor del proceso | OPD SP1.1 |
-| Identificación | Verificar si es necesario implementar un proceso comprobando que la necesidad o idea no se pueda abordar por medio de una política, una guía o un estándar. Si es necesario revisar el siguiente documento para comprobar: MAN-BDT-001 ¿Realmente necesito un proceso? - Documentos de Google | Autor del proceso | OPD SP1.1 |
+| Identificación | Verificar si es necesario implementar un proceso comprobando que la necesidad o idea no se pueda abordar por medio de una política, una guía o un estándar. Si es necesario revisar el siguiente documento para comprobar: [MAN-BDT-001 ¿Realmente necesito un proceso?](https://github.com/Black-Dot-2024/docs/wiki/MAN%E2%80%90BDT%E2%80%90001-%C2%BFRealmente-necesito-un-proceso%3F) | Autor del proceso | OPD SP1.1 |
 | Definición | Asignar un identificador único para el proceso | Autor del proceso | OPF SP1.1 <br> OPD SP1.1 |
 | Definición | Seguir el [formato](https://github.com/Black-Dot-2024/docs/wiki/PL%E2%80%90BDT%E2%80%90001-Plantilla-de-Procesos) para definir un proceso | Autor del proceso | OPF SP1.1 <br> OPD SP1.1 |
 | Definición | Identificar y definir el propósito del proceso | Autor del proceso | OPF SP1.1 <br> OPD SP1.1 |
