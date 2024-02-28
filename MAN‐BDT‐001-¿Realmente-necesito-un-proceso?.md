@@ -30,6 +30,8 @@ El diagrama del proceso es opcional
     - Cuando necesito una regla o norma que aplique a todo el departamento; cuando quiero definir un acuerdo único no relacionado a una serie de pasos; o cuando quiero establecer un principio que garantice la seguridad, la integridad o la alineación con los intereses y valores del departamento. Si se puede escribir en una sola oración, una política es más útil que un proceso.
 5. ¿Necesito un estándar?
      - Cuando busco que el departamento siga un set de normas previamente consensuadas, probadas y mejoradas por una organización respetada.
+
+
 Si tu necesidad o idea no se puede ver plasmada en ninguna de las anteriores entonces realmente necesitas un proceso. Para definirlo es importante seguir el script de [Creación de procesos](https://github.com/Black-Dot-2024/docs/wiki/PRO%E2%80%90BDT%E2%80%90001-Creaci%C3%B3n-de-Procesos).
 
 
