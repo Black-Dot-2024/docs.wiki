@@ -1,5 +1,5 @@
 # PRO-BDT-006 Gestión de solicitud de cambio de requerimientos
-v 1.0.0 / REQM, 
+v 1.0.0 / REQM, RD
 
 ## Propósito
 Manejar la solicitud para cambios, creación o deprecación de requerimientos posterior al acuerdo de requerimientos iniciales.
