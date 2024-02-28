@@ -22,6 +22,7 @@
 * [EST-BDT-001 Redacción para Documentos](https://github.com/Black-Dot-2024/docs/wiki/EST%E2%80%90BDT%E2%80%90001-Redacci%C3%B3n-para-Documentos)
 
 # Manuales
+* [MAN‐BDT‐001 ¿Realmente necesito un proceso?](https://github.com/Black-Dot-2024/docs/wiki/MAN%E2%80%90BDT%E2%80%90001-%C2%BFRealmente-necesito-un-proceso%3F)
 
 # Plantillas
 * [PL‐BDT‐001 Plantilla de Procesos](https://github.com/Black-Dot-2024/docs/wiki/PL%E2%80%90BDT%E2%80%90001-Plantilla-de-Procesos)
