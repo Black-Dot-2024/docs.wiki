@@ -34,7 +34,7 @@ La importancia de este documento es mantener un estándar e identidad para todos
 2. Las versiones se escribirán con una *v* antes del número de la versión.
 
 ### Diagramas
-1. Los diagramas de proceso son opcionales, a menos que se indique lo contrario, y deben estar en escala de grises y lenguaje UML bajo los [estándares de diagramas UML](https://docs.google.com/document/d/1n1IofvlcN9zDydZeahoQWIXB4zi0VKJZxxLy9o33RlY/edit). 
+1. Los diagramas de proceso son opcionales, a menos que se indique lo contrario, y deben estar en escala de grises y lenguaje UML bajo los [estándares de diagramas UML](https://github.com/Black-Dot-2024/docs/wiki/EST%E2%80%90BDT%E2%80%90002-Diagramas-UML). 
 
 ### Fechas
 1. El formato de las fechas es dd/mm/aaaa.
