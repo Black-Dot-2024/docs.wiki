@@ -16,7 +16,7 @@ Neceisdad del cliente documentada
 ## Descripción
 | Fase | Actividades | Responsables | Prácticas Asociadas al CMMI |
 |------|-------------|--------------|-----------------------------|
-| Previo a la sesión | Agendar sesión con el cliente vía correo ya sea presencia o por zoom | PO | PP SP 3.3 <br> PMC SP 1.5 |
+| Previo a la sesión | Agendar sesión con el cliente vía correo ya sea presencial o por zoom | PO | PP SP 3.3 <br> PMC SP 1.5 |
 | Previo a la sesión | Definir las preguntas que se le harán al socio para conocer más de su contexto | PO, Team Members | PP SP 2.6 |
 | Previo a la sesión | Priorizar las preguntas para poder obtener la información más valiosa del socio | PO, TL, AO, Team Members | PP SP 2.6 |
 | Previo a la sesión | Enviar las preguntas priorizadas al socio | PO | PP SP 2.6 |
