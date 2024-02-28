@@ -15,6 +15,7 @@
 * [PRO‐BDT‐004 Recolección y Entendimiento de requerimientos](https://github.com/Black-Dot-2024/docs/wiki/PRO%E2%80%90BDT%E2%80%90004-Recolecci%C3%B3n-y-Entendimiento-de-requerimientos)
 * [PRO‐BDT‐005 Definir visión del proyecto](https://github.com/Black-Dot-2024/docs/wiki/PRO%E2%80%90BDT%E2%80%90005-Definir-visi%C3%B3n-del-proyecto)
 * [PRO‐BDT‐006 Gestión de solicitud de cambio de requerimientos](https://github.com/Black-Dot-2024/docs/wiki/PRO%E2%80%90BDT%E2%80%90006-Gesti%C3%B3n-de-solicitud-de-cambio-de-requerimientos)
+* [PRO-BDT-007 Monitoreo del Plan de Riesgo](https://github.com/Black-Dot-2024/docs/wiki/PRO%E2%80%90BDT%E2%80%90007-Monitoreo-del-Plan-de-Riesgo)
 
 # Estándares
 * [EST-BDT-001 Redacción para Documentos](https://github.com/Black-Dot-2024/docs/wiki/EST%E2%80%90BDT%E2%80%90001-Redacci%C3%B3n-para-Documentos)
