@@ -19,7 +19,7 @@ Documentación de la Visión del Proyecto y Carta de Intención firmada
 | Definición | Definir la misión, visión, necesidades y objetivos del proyecto | Equipo de trabajo | RM SP 1.1 <br> RD SP 1.2 |
 | Definición | Identificar los hitos del proyecto | Equipo de trabajo | PP SP 2.1 |
 | Definición | Definir los entregables y sus criterios de éxito | Equipo de trabajo | PP SP 2.1 |
-| Definición | Incluir el plan de riesgos del proyecto | Equipo de trabajo | PP SP 2.2 |
+| Definición | Incluir el plan de riesgos, plan de gestión y arquitectura del proyecto | Equipo de trabajo | PP SP 2.2 |
 | Validación | Validar la visión con el departamento | PO, Team Member | PP SP 3.1 <br> PP SP 2.7 <br> VAL SP 1.1 |
 | Validación | Crear una presentación de la visión proyecto y el carta de intención | PO, Team Member | VAL SP 1.1 |
 | Validación | Agendar sesión de validación con el cliente, por el método de comunicación acordado | PO | PP SP 3.3 <br> PMC SP 1.5 |
@@ -32,5 +32,4 @@ Documentación de la Visión del Proyecto y Carta de Intención firmada
 |---------|--------|------------------|--------------|-----------------|
 | v 1.0.0 | Creación del proceso | Carlos Velasco | Daniel Hurtado | 25/02/2024 |
 | v 2.0.0 | Se adapto a Project Charter| Alejandra Cabrera | Pendiente| 27/02/2024 |
-| v 3.0.0 | Se hizo una combinación entre los elementos valiosos del Project Charter y de las recomendaciones en DAD | Alejandra Cabrera <br> Yuna Chung| Ricardo Fernández| 27/02/2024 |
-| v 3.1.0 | Eliminar plan de gestión y arquitectura de la visión del proyecto | Carlos Velasco | | 27/02/2024 |
+| v 3.0.0 | Se hizo una combinación entre los elementos valiosos del Project Charter y de las recomendaciones en DAD | Alejandra Cabrera <br> Yuna Chung| Ricardo Fernández <br> Carlos Velasco| 27/02/2024 |
