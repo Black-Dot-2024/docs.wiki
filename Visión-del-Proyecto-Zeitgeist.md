@@ -57,9 +57,27 @@ Falta por agregar
 
 # Iteraciones del proyecto 
 
-```
-Falta por agregar 
-```
+## Comienzo
+Dos iteraciones (Se crean por primera vez los lineamientos departamentales, se validan y se modifican para consolidarlos en la segunda iteración)
+
+####    Milestones asociadas:
+- Inicio del proyecto
+- Validación de la visión con el cliente
+
+## Construcción
+Tres iteraciones (Se estima que al menos presentemos 3 versiones que puedan tener retroalimentación antes del producto final)
+
+####    Milestones asociadas:
+- Prueba de arquitectura
+- Viabilidad del proyecto
+
+## Transición
+Tres iteraciones 
+####    Milestones asociadas:
+- MVP
+- MBI 1
+- MBI 2
+
 
 # Arquitectura 
 
