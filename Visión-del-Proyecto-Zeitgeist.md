@@ -106,6 +106,17 @@ Tres iteraciones
 | Frontend | ReactJS con Material-UI | Angular con Angular Material | Vue.JS con Vuetify | ReactJS ofrece una curva de aprendizaje más suave y una mayor flexibilidad en comparación con Angular, lo que permite un desarrollo más rápido y eficiente. Material-UI proporciona un conjunto de componentes de diseño coherente y personalizable que se integra bien con ReactJS. Angular y Vue.js son potentes, pero ReactJS ofrece mayor agilidad en el desarrollo.|
 | Lenguaje de Programación | TypeScript | Python | JavaScript | TypeScript ofrece ventajas significativas en términos de seguridad de tipos y detección de errores en tiempo de compilación, lo que reduce los errores en tiempo de ejecución en aplicaciones complejas como un ERP. Python y JavaScript son versátiles, pero carecen de la seguridad de tipos de TypeScript. |
 
+## Presupuestos de Despliegue
+
+En esta propuesta, presentamos una estimación de costos para los servicios de infraestructura que se utilizarán en el proyecto. 
+
+| Propuesta | Descripción de Servicios | Costo Total Mensual (MXN) |
+|-----------|--------------------------|---------------------------|
+| Gratuito AWS | Servicios gratuitos limitados para alojar la aplicación y almacenar documentos. | $5 |
+| Básico AWS | Servicios básicos para alojar y gestionar la aplicación, con almacenamiento para documentos y archivos  | 114 |
+| Avanzado AWS | Servicios mejorados para un mejor rendimiento y capacidad de almacenamiento. | $315 |
+| Alternativa Google | Alternativa gratuita con servicios de Google para alojar y gestionar la aplicación, con límites de uso. | $0 |
+
 # Riesgos 
 
 ```
