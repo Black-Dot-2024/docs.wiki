@@ -80,10 +80,24 @@ Los objetivos de la fase de construcción son:
 
 # Iteraciones del proyecto 
 
+```mermaid
+gantt
+    title Fase de Inicio
+    dateFormat YYYY-MM-DD
+    section Coordinate
+        Initiate team   :2024-02-12, 2d
+        Junta con Socio :2024-02-13, 1d
+    section Colaborate
+        Formación de equipo :2024-02-16, 1d
+        Asignación de CR :2024-02-14, 1d
+        Definición de requerimientos :2024-02-27, 3d
+        Definición de arquitectura :2024-02-22, 8d
+        Alineación con estrategia de CR :2024-02-14, 1d
+        Desarrollo de visión compartida :2024-02-14, 1d
+    section Conclude
+        Milestone review :2024-03-5, 3d
+        Comunicar visión con CR   :1d
 ```
-Falta por agregar 
-```
-
 # Arquitectura 
 
 ```
