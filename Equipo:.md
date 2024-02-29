@@ -54,9 +54,15 @@ Herramientas de gestión de actvidades
 * [Calendario del grupo](https://calendar.google.com/calendar/u/0?cid=YTAxYWYwZDE0MjNjZWE5OWM1MjgwZjEyMmVmNDJiNjIxMTMxMTllMWQ2ZTljODgzODFhOGFhYTVhNTE2ZGE5N0Bncm91cC5jYWxlbmRhci5nb29nbGUuY29t)
 * Github
 
+# Comunicación 
+## En el equipo:
 Horario de comunicación:
 * 9:00 - 20:00 L-V
 * S-D Bajo demanda
 
+## Con los profesores: 
+[Aquí](https://github.com/Black-Dot-2024/docs/wiki/Comunicaci%C3%B3n-con-profesores)
+
 # Compromisos
 Se encuentran en la siguiente página: [Compromisos](https://github.com/Black-Dot-2024/docs/wiki/Compromisos-Departamentales)
+
