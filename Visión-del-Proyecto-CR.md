@@ -6,12 +6,6 @@ Atender la ineficiencia en el proceso de diagnóstico de los colaboradores, junt
 
 - Reducir en un 30% el tiempo invertido en la generación de reportes por parte del equipo dedicado a la consultoría y desarrollo organizacional de CR
 
-# Alcance y restricciones 
-
-```
-Falta por agregar 
-```
-
 # Entregables
 
 - Código fuente
