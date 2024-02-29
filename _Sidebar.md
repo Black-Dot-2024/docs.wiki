@@ -11,6 +11,9 @@
 # Políticas
 * [POL‐BDT‐001 Identificadores de Documentación](https://github.com/Black-Dot-2024/docs/wiki/POL%E2%80%90BDT%E2%80%90001-Identificadores-de-Documentaci%C3%B3n)
 
+# Plan de Comunicación
+* [Comunicación con profesores](https://github.com/Black-Dot-2024/docs/wiki/Comunicaci%C3%B3n-con-profesores)
+
 # Procesos
 * [PRO-BDT-001 Creación de Procesos](https://github.com/Black-Dot-2024/docs/wiki/PRO%E2%80%90BDT%E2%80%90001-Creaci%C3%B3n-de-Procesos)
 * [PRO-BDT-002 Forma de Trabajo](https://github.com/Black-Dot-2024/docs/wiki/PRO%E2%80%90BDT%E2%80%90002-Forma-de-Trabajo)
