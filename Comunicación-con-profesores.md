@@ -13,7 +13,7 @@ En nuestro departamento, reconocemos la importancia de una comunicación respons
 Los canales de comunicación principales con los profesores será mediante el correo institucional y por el canal de discord de la UF (unidad de formación), en caso de requerir asesoria o de necesitar una comunicacion directa por otros medios se presenta la especialización de cada profesor en la siguiente tabla:
 
 | Nombre del profesor | Especialidad |
-| :-----------------: | :----------: |
+| :-----------------: | :---------- |
 | Eduardo Daniel Juárez Pineda | Profesor de los módulos Procesos para el desarrollo de sofware comercia y Administración inicial de proyectos |
 | Lilia Carolina Rodríguez Galván | Maestra de ética, en administración y consultora de negocios |
 | Denisse Lizbeth Maldonado Flores | Desarrolladora de software, UX/UI, Móviles, consejos prácticos |
