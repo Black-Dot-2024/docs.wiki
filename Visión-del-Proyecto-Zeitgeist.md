@@ -2,7 +2,7 @@
 
 Mejorar la trazabilidad y continuidad de las actividades de los proyectos de la empresa y facilitar la comunicación de éstos entre los departamentos legal y contable.
 
-# Visión
+# Misión
 
 Sistema centralizado de gestión de proyectos que le permita a la empresa concentrarse en consultar y no en administrar
 
