@@ -23,6 +23,7 @@
 * [PRO‐BDT‐006 Gestión de solicitud de cambio de requerimientos](https://github.com/Black-Dot-2024/docs/wiki/PRO%E2%80%90BDT%E2%80%90006-Gesti%C3%B3n-de-solicitud-de-cambio-de-requerimientos)
 * [PRO-BDT-007 Monitoreo del Plan de Riesgo](https://github.com/Black-Dot-2024/docs/wiki/PRO%E2%80%90BDT%E2%80%90007-Monitoreo-del-Plan-de-Riesgo)
 * [PRO-BTD-008 Planeación y ejecución de minutas](https://github.com/Black-Dot-2024/docs/wiki/PRO‐BDT‐008-Planeación-y-ejecución-de-minutas)
+* [PRO-BTD-009 Desarrollo de Requisitos del Sistema](https://github.com/Black-Dot-2024/docs/wiki/PRO%E2%80%90BTD%E2%80%90009-Proceso-de-Desarrollo-de-Requisitos-del-Sistema)
 
 # Estándares
 * [EST-BDT-001 Redacción para Documentos](https://github.com/Black-Dot-2024/docs/wiki/EST%E2%80%90BDT%E2%80%90001-Redacci%C3%B3n-para-Documentos)
