@@ -10,36 +10,36 @@
 # Equipo
 | Nombre| Usuario |Rol Primer Periodo| Rol Segundo Periodo| Rol Tercer Periodo|
 | ----------- | ----------- |----------- |----------- |----------- |
-|Olimpia García| @Yo| Program Manager| | |
-|Daniel Portaluppi| @porta| Program Manager| | |
-|Ricardo Fernández| @Richie| Product Owner| | |
-|Mike Tena| @Bromaeg| Product Owner| | |
-|Carlos Salguero| @salgue441| Arquitecture Owner| | |
-|Cajas | @cajas| Arquitecture Owner| | |
-|Rodrigo Terán| @Terán| Team Leader| | |
-|Charlie Velasco| @charlesvela66| Team Leader| | |
-|Ricardo Rosales | | Team member| | |
-|Diego Sandoval| | Team member| | |
-|Diego Llaca | | Team member / Comité de ética | | |
-|Yuna Chung | | Team member| | |
-|Alejandra Cabrera| | Team member| | |
-|Armando Rosas| @ArmandoRosasB | Team member| | |
-|Damariz Licea| | Team member| | |
-|David Langarica| | Team member| | |
-|Arturo Díaz| | Team member| | |
-|Denisse Dominguez| | Team member/ Comité de ética | | |
-|Daniel Hurtado| | Team member| | |
-|Diego Perdomo| | Team member| | |
-|Diego Vega| @dvegaa20 | Team member| | |
-|Frida Bailleres| @FridaBG| Team member| | |
-|Ian PC| | Team member| | |
-|Juan Pablo Cabrera| | Team member / Comité de ética | | |
-|Mafer Moreno| | Team member| | ||
-|Ramona Nájera| @RamonaNF | Team member / Comité de ética | | |
-|José Riosmena| | Team member| | |
-|Sebastián Flores| | Team member / Comité de ética | | |
-|Sergio Garnica| | Team member| | |
-|Uri Gopar| | Team member| | |
+| Olimpia García | @OlimpiaGarcia | Program Manager| | |
+| Daniel Portaluppi | @danfupo03 | Program Manager| | |
+| Ricardo Fernández | @ICDSLI-Richard | Product Owner| | |
+| Miguel Ángel Tena | @Bromaeg | Product Owner| | |
+| Carlos Salguero | @salgue441 | Architecture Owner| | |
+| Daniel Cajas | @DanielSebasCM | Architecture Owner| | |
+| Rodrigo Terán| @RodrigoTeran | Team Leader| | |
+| Charlie Velasco| @charlesvela66 | Team Leader| | |
+| Ricardo Rosales | @ricardo020202 | Team member | | |
+| Diego Sandoval | @DiegoSandovalV | Team member| | |
+| Diego Llaca | @VON0222 | Team member <br> Comité de ética | | |
+| Yuna Chung | @yna2131 | Team member| | |
+| Alejandra Cabrera | @alejandraa-cruiz | Team member| | |
+| José Armando Rosas | @ArmandoRosasB | Team member| | |
+| Damariz Licea | @DamarizLicea | Team member| | |
+| David Langarica | @DavidLangarica | Team member| | |
+| Arturo Díaz | @dembA7 | Team member| | |
+| Denisse Dominguez | @DenisseDB | Team member <br> Comité de ética | | |
+| Daniel Hurtado | @DHurtado714-itesm | Team member | | |
+| Diego Perdomo | @DiegoPrdomoS | Team member | | |
+| Diego Vega | @dvegaa20 | Team member | | |
+| Frida Bailleres | @FridaBG | Team member | | |
+| Ian Padrón | @Ian326 | Team member | | |
+| Juan Pablo Cabrera | @JP-coder2000 | Team member <br> Comité de ética | | |
+| María Fernanda Moreno | @mafeermoreno | Team member | | ||
+| Ramona Nájera | @RamonaNF | Team member <br> Comité de ética | | |
+| José Riosmena | @Riosmena | Team member| | |
+| Sebastián Flores | @sebFlores02 | Team member <br> Comité de ética | | |
+| Sergio Garnica | @sgarnica1 | Team member| | |
+| Uri Gopar | @UriGOPAR | Team member| | |
 
 # Reglamento del equipo:
 ## Roles:
