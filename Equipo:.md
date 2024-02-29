@@ -59,4 +59,4 @@ Horario de comunicación:
 * S-D Bajo demanda
 
 # Compromisos
-Se encuentran en la siguiente página: [Compromisos](https://github.com/Black-Dot-2024/docs/wiki/Compromisos:)
+Se encuentran en la siguiente página: [Compromisos](https://github.com/Black-Dot-2024/docs/wiki/Compromisos-Departamentales)
