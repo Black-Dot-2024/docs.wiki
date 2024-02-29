@@ -81,9 +81,30 @@ Tres iteraciones
 
 # Arquitectura 
 
-```
-Falta por agregar 
-```
+## Arquitectura seleccionada
+
+### Frontend 🌐
+
+- [**React**](https://reactjs.org/) ⚛️: Biblioteca de JavaScript para construir interfaces de usuario. Utilizada para gestionar el estado y las interacciones en la aplicación web.
+- [**TypeScript**](https://www.typescriptlang.org/) 📘: Superset de JavaScript que añade tipado estático, mejorando la calidad del código y la productividad.
+- [**Tailwind CSS**](https://tailwindcss.com/) 🎨: Framework de CSS para diseñar componentes de interfaz de usuario con estilos predefinidos y utilidades personalizables.
+
+### Backend 🔧
+
+- [**Node.js**](https://nodejs.org/) 🟢: Entorno de ejecución para JavaScript en el servidor, maneja las solicitudes HTTP y la lógica de negocio.
+- [**Express.js**](https://expressjs.com/) 🚀: Framework para Node.js que facilita la creación de servidores web y la definición de rutas de API.
+- [**Prisma**](https://www.prisma.io/) 🗃️: Herramienta ORM para modelar y gestionar la base de datos, simplificando las interacciones con PostgreSQL.
+- [**PostgreSQL**](https://www.postgresql.org/) 🐘: Sistema de gestión de bases de datos relacional, utilizado para almacenar los datos de la aplicación.
+- [**Mocha**](https://mochajs.org/) & [**Chai**](https://www.chaijs.com/) ☕🍵: Herramientas para realizar pruebas unitarias y de integración en el backend.
+
+## Justificación de arquitectura
+
+| Aspecto | Opción seleccionada | Alternativa 1 | Alternativa 2 | Razón de la selección |
+|---------|---------------------|---------------|---------------|-----------------------|
+| Backend | NodeJS con Express  | Django y python | Flask y python | Node.js con Express es altamente eficiente para operaciones I/O no bloqueantes, lo que es crucial para un ERP que maneja múltiples solicitudes simultáneas. Django y Flask son robustos, pero Node.js supera en rendimiento para aplicaciones en tiempo real y de alta concurrencia. | 
+| ORM | Prisma | SQLAlchemy | Django ORM | Prisma ofrece una integración perfecta con TypeScript y una experiencia de desarrollo más moderna y segura, con funciones avanzadas como la migración automática de esquemas. SQLAlchemy y Django ORM son poderosos, pero Prisma proporciona una experiencia más fluida con TypeScript. |
+| Frontend | ReactJS con Material-UI | Angular con Angular Material | Vue.JS con Vuetify | ReactJS ofrece una curva de aprendizaje más suave y una mayor flexibilidad en comparación con Angular, lo que permite un desarrollo más rápido y eficiente. Material-UI proporciona un conjunto de componentes de diseño coherente y personalizable que se integra bien con ReactJS. Angular y Vue.js son potentes, pero ReactJS ofrece mayor agilidad en el desarrollo.|
+| Lenguaje de Programación | TypeScript | Python | JavaScript | TypeScript ofrece ventajas significativas en términos de seguridad de tipos y detección de errores en tiempo de compilación, lo que reduce los errores en tiempo de ejecución en aplicaciones complejas como un ERP. Python y JavaScript son versátiles, pero carecen de la seguridad de tipos de TypeScript. |
 
 # Riesgos 
 
