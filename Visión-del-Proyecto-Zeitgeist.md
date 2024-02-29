@@ -4,7 +4,7 @@ Mejorar la trazabilidad y continuidad de las actividades de los proyectos de la 
 
 # Misión
 
-Sistema centralizado de gestión de proyectos que le permita a la empresa concentrarse en consultar y no en administrar
+Sistema centralizado de gestión de proyectos que les permita atender de manera continua las actividades de un proyecto y eliminar horas perdidas por olvido de ellas
 
 # Objetivos
 
