@@ -7,7 +7,7 @@
 * [Visión del Proyecto CR](https://github.com/Black-Dot-2024/docs/wiki/Visi%C3%B3n-del-Proyecto-CR)
 
 # Ética
-
+* [Link para denuncias anónimas](https://forms.gle/Kt7kXEmnLhu68o9HA)
 # Políticas
 * [POL‐BDT‐001 Identificadores de Documentación](https://github.com/Black-Dot-2024/docs/wiki/POL%E2%80%90BDT%E2%80%90001-Identificadores-de-Documentaci%C3%B3n)
 
