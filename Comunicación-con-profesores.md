@@ -25,3 +25,11 @@ Los canales de comunicación principales con los profesores será mediante el co
 | Carlos Leonardo Sánchez Higuera | Auditor y consultor, certificado en TICs y gestión de calidad. Profesor del módulo Visión de estándares internacionales para el desarrollo de software |
 | Karel Gutiérrez González | Comuinicóloga con maestría en responsabilidad social, y consultora de empresas |
 | Raquel Ortiz Ledesma | Internacionalista con Maestría en Estudias humanísticos y Doctora en Derechos Humanos | 
+
+
+## Control de cambios
+| Versión | Cambio | Autor del cambio | Aprobado por | Fecha de cambio |
+|---------|--------|------------------|--------------|-----------------|
+| v 1.0.0 | Creación del plan| Diego Sandoval |  Yuna Chung | 28/02/2024 |
+| v 1.0.1 | Se agregá tabla de profesores| Yuna Chung | Diego Sandoval  | 29/02/2024 |
+
