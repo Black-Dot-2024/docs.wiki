@@ -84,8 +84,9 @@ gantt
     section Colaborate
         Formación de equipo :2024-02-16, 1d
         Asignación de CR :2024-02-14, 1d
-        Definición de requerimientos :2024-02-27, 3d
-        Definición de arquitectura :2024-02-22, 8d
+        Definición de requerimientos :2024-02-29, 8d
+        Definición de arquitectura :2024-02-26, 5d
+        Definición de visión :2024-02-19, 12d
         Alineación con estrategia de CR :2024-02-14, 1d
         Desarrollo de visión compartida :2024-02-14, 1d
     section Conclude
