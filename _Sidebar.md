@@ -3,7 +3,7 @@
 * [Equipo](https://github.com/Black-Dot-2024/docs/wiki/Equipo:)
 * [Misión, Visión, Valores y Objetivos](https://github.com/Black-Dot-2024/docs/wiki/Misi%C3%B3n,-Visi%C3%B3n,-Valores-y-Objetivos:)
 * [Compromisos](https://github.com/Black-Dot-2024/docs/wiki/Compromisos-Departamentales)
-* [vision del proyecto ZG] (https://github.com/Black-Dot-2024/docs/wiki/Visi%C3%B3n-del-Proyecto-Zeitgeist)
+* [Visión del proyecto ZG](https://github.com/Black-Dot-2024/docs/wiki/Visi%C3%B3n-del-Proyecto-Zeitgeist)
 * [Visión del Proyecto CR](https://github.com/Black-Dot-2024/docs/wiki/Visi%C3%B3n-del-Proyecto-CR)
 
 # Ética
