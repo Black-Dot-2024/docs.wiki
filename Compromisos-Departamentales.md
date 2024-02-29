@@ -6,11 +6,10 @@ En caso de incumplimiento, se aplicarán las consecuencias correspondientes.
 ## Índice
 
 - [Compromiso 01: Ejecución de horas](#compromiso-01-ejecución-de-horas)
-- [Compromiso 02: Compromiso de horas](#compromiso-02-compromiso-de-horas)
-- [Compromiso 03: Comunicación en el Departamento](#compromiso-03-comunicación-en-el-departamento)
-- [Compromiso 04: Juntas del Departamento](#compromiso-04-juntas-del-departamento)
-- [Compromiso 05: Respeto en la comunicación](#compromiso-05-respeto-en-la-comunicación)
-- [Compromiso 06: Asistencia interpersonal](#compromiso-06-asistencia-interpersonal)
+- [Compromiso 02: Comunicación en el Departamento](#compromiso-03-comunicación-en-el-departamento)
+- [Compromiso 03: Juntas del Departamento](#compromiso-04-juntas-del-departamento)
+- [Compromiso 04: Respeto en la comunicación](#compromiso-05-respeto-en-la-comunicación)
+- [Compromiso 05: Asistencia interpersonal](#compromiso-06-asistencia-interpersonal)
 
 
 ### Compromiso 01: Ejecución de horas
@@ -26,19 +25,7 @@ Se espera que cada miembro del departamento cumpla con las horas de trabajo regi
 
 ---
 
-### Compromiso 02: Compromiso de horas
-
-#### Descripción
-
-Registrar las horas de trabajo diariamente ([Plantilla de Registro de Horas](https://docs.google.com/spreadsheets/u/0/d/1bhf-OiR1fNgbgHjvhWRR5sVTf8mYwo7i3njrCRAMbaw/edit)). Incluyendo la modalidad de trabajo, la descripción de las actividades realizadas y adjuntando evidencia de las mismas.
-
-#### **Consecuencias de incumplimiento**
-
-1. El Team Leader revisará la causa de la falta una vez el Project Manager le notifique.
-
----
-
-### Compromiso 03: Comunicación en el Departamento
+### Compromiso 02: Comunicación en el Departamento
 
 #### Descripción
 
@@ -50,7 +37,7 @@ Mantener una comunicación activa dentro del departamento en horario laboral: 9:
 
 ---
 
-### Compromiso 04: Juntas del Departamento
+### Compromiso 03: Juntas del Departamento
 
 ***NOTA.** Revisar
 
@@ -68,7 +55,7 @@ Asistir a las juntas semanales del departamento:
 
 ---
 
-### Compromiso 05: Respeto en la comunicación
+### Compromiso 04: Respeto en la comunicación
 
 #### Descripción
 
@@ -82,7 +69,7 @@ Mantener un lenguaje respetuoso y profesional en la comunicación con los demás
 
 ---
 
-### Compromiso 06: Asistencia interpersonal
+### Compromiso 05: Asistencia interpersonal
 
 #### Descripción
 
