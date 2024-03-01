@@ -89,7 +89,7 @@ Tres iteraciones
 | Architecture Owner | Carlos Salguero |
 | Project Team Member | Diego Perdomo, Armando Rosas Balderas, Sebastian Flores, Sergio Garnica, Daniel Hurtado, Frida Bailleres, Denisse Dominguez, Ian Padrón, Yuna Chung ., Arturo Díaz y Ramona Nájera |
 
-# Project Milestones
+# Hitos del Proyecto
 
 | | Descripción | Fecha |
 |-|-------------|-------|
