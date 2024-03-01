@@ -39,6 +39,17 @@ Consultar, agregar, borrar y modificar proyectos de la empresa y sus actividades
 | Establecer una visión compartida con el cliente   |                                                   |                                           |
 | Asegurar financiamiento del proyecto              |                                                   |                                           |
 
+A lo largo de todo el ciclo de vida, las siguientes actividades deben verse reflejadas de forma continua
+* Desarrollar las habilidades del equipo
+* Transformar nuestro WoW
+* Manejar trabajo entrante
+* Organización del equipo
+* Coordinar actividades
+* Aprovechar y mejorar la infraestructura existente
+* Monitorear métricas 
+* Evaluación de resultados
+* Manejar el riesgo
+
 # Iteraciones del proyecto 
 
 ## Comienzo
