@@ -98,7 +98,7 @@ gantt
         MBI 1 :2024-05-13, 12d
         MBI 2 :2024-05-27, 12d
     section Transition
-        MVP Transition :2024-05-5, 5d
+        MVP Transition :2024-05-5, 6d
         MBI 1 Transition :2024-05-22, 3d
         MBI 2 Transition :2024-06-5, 3d
 
