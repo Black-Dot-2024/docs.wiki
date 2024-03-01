@@ -78,10 +78,9 @@ Los objetivos de la fase de construcción son:
 gantt
     title Fase de Inicio
     dateFormat YYYY-MM-DD
-    section Coordinate
+    section Inception
         Initiate team   :2024-02-12, 2d
         Junta con Socio :2024-02-13, 1d
-    section Colaborate
         Formación de equipo :2024-02-16, 1d
         Asignación de CR :2024-02-14, 1d
         Definición de requerimientos :2024-02-29, 8d
@@ -89,9 +88,20 @@ gantt
         Definición de visión :2024-02-19, 12d
         Alineación con estrategia de CR :2024-02-14, 1d
         Desarrollo de visión compartida :2024-02-14, 1d
-    section Conclude
         Milestone review :2024-03-5, 3d
         Comunicar visión con CR   :1d
+    section Construction
+        MVP :2024-04-1, 40d
+        1° Iteración :2024-04-1, 12d
+        2° Iteración :2024-04-15, 12d
+        3° Iteración :2024-04-29, 12d
+        MBI 1 :2024-05-13, 12d
+        MBI 2 :2024-05-27, 12d
+    section Transition
+        MVP Transition :2024-05-5, 5d
+        MBI 1 Transition :2024-05-22, 3d
+        MBI 2 Transition :2024-06-5, 3d
+
 ```
 # Arquitectura 
 
