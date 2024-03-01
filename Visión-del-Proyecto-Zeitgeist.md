@@ -28,9 +28,16 @@ Consultar, agregar, borrar y modificar proyectos de la empresa y sus actividades
 
 # Ciclo de vida del proyecto
 
-```
-Falta por agregar 
-```
+| Comienzo                                          | Ejecución                                         | Transición                                |
+| :-------:                                         | :--------:                                        | :----------:                              |
+| Consolidar el departamento                        | Realizar prueba temprana de arquitectura          | Garantizar la disponibilidad del producto |
+| Alinearse a la visión del cliente                 | Abordar las necesidades cambiantes del cliente    | Desplegar la solución                     |
+| Definir el alcance                                | Producir una solución potencialmente consumible   |                                           |
+| Identificar estrategia de arquitectura            | Mejorar la calidad                                |                                           |
+| Planificar las entregas                           | Acelerar la entrega de valor                      |                                           |
+| Desarrollar estrategia de pruebas                 |                                                   |                                           |
+| Establecer una visión compartida con el cliente   |                                                   |                                           |
+| Asegurar financiamiento del proyecto              |                                                   |                                           |
 
 # Iteraciones del proyecto 
 
