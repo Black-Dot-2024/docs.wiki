@@ -53,26 +53,26 @@ A lo largo de todo el ciclo de vida, las siguientes actividades deben verse refl
 # Iteraciones del proyecto 
 
 ## Comienzo
-Dos iteraciones
+Se realizarán dos iteraciones.
 
-(Se crean por primera vez los lineamientos departamentales, se validan y se modifican para consolidarlos en la segunda iteración)
+**1ra iteración**: Se crea la primera versión de los lineamientos departamentales y se validan. <br>
+**2da iteración**: Se modifican los lineamientos de acuerdo a la reatroalimentación para consolidarlos.
 
-####    Milestones asociadas:
+####    Hitos asociados:
 - Inicio del proyecto
 - Validación de la visión con el cliente
 
 ## Construcción
-Tres iteraciones
+Se realizarán al menos tres iteraciones, una por cada versión para que sea validada antes de pasar a la fase de transición.
 
-(Se estima que al menos presentemos 3 versiones que puedan tener retroalimentación antes del producto final)
-
-####    Milestones asociadas:
+####    Hitos asociados:
 - Prueba de arquitectura
 - Viabilidad del proyecto
 
 ## Transición
-Tres iteraciones 
-####    Milestones asociadas:
+Se realizarán tres iteraciones, una por cada versión entregada.
+
+####    Hitos asociados:
 - MVP
 - MBI 1
 - MBI 2
