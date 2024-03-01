@@ -9,6 +9,9 @@ Sistema centralizado de gestión de proyectos que les permita atender de manera 
 # Objetivos
 
 - Facilitar la consulta de información de un proyecto en un solo lugar
+- Reducir el tiempo que conlleva gestionar las tareas pertenecientes a un proyecto
+- Proporcionar un recordatorio de las actividades 
+
 - Aumentar la cantidad de proyectos semestrales que acepta la empresa en al menos 1.
 - Reducir la cantidad de actividades olvidadas relacionadas a un proyecto en un 30%.
 
