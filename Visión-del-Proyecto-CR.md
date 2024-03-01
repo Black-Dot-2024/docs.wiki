@@ -76,7 +76,6 @@ Los objetivos de la fase de construcción son:
 
 ```mermaid
 gantt
-    title Fase de Inicio
     dateFormat YYYY-MM-DD
     section Inception
         Initiate team   :2024-02-12, 2d
