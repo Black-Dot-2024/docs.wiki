@@ -89,6 +89,7 @@ gantt
         Desarrollo de visión compartida :2024-02-14, 1d
         Milestone review :2024-03-5, 3d
         Comunicar visión con CR   :1d
+        Entrenamiento en Oodo :2024-03-18, 14d
     section Construction
         MVP :2024-04-1, 40d
         1° Iteración :2024-04-1, 12d
